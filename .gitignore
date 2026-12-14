@@ -1,0 +1,6 @@
+out/
+cache/
+broadcast/
+*.log
+.DS_Store
+Thumbs.db
